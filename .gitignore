@@ -1,0 +1,101 @@
+# ===============================
+# Python
+# ===============================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# ===============================
+# Virtual Environments
+# ===============================
+.venv/
+venv/
+env/
+ENV/
+
+# ===============================
+# PyTorch / Deep Learning
+# ===============================
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.trt
+*.engine
+
+# Saved checkpoints & logs
+checkpoints/
+runs/
+logs/
+wandb/
+lightning_logs/
+
+# ===============================
+# Datasets (do NOT commit)
+# ===============================
+data/
+datasets/
+cifar-10-batches-py/
+cifar-100-python/
+*.zip
+*.tar
+*.tar.gz
+
+# ===============================
+# Experiment Outputs
+# ===============================
+outputs/
+results/
+figures/generated/
+attention_maps/
+heatmaps/
+*.npy
+*.npz
+*.png
+
+# ===============================
+# Jupyter / IPython
+# ===============================
+.ipynb_checkpoints/
+*.ipynb
+
+# ===============================
+# LaTeX Build Files
+# ===============================
+*.aux
+*.log
+*.out
+*.toc
+*.lof
+*.lot
+*.fls
+*.fdb_latexmk
+*.bbl
+*.blg
+*.synctex.gz
+
+# ===============================
+# OS / Editor Files
+# ===============================
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# ===============================
+# System / Temp
+# ===============================
+tmp/
+temp/
+*.tmp
+
+# ===============================
+# Secrets
+# ===============================
+.env
+.env.*
+hf_token.txt

@@ -1,0 +1,17 @@
+dataset:
+  name: cifar100
+  num_classes: 100
+  img_size: 224
+  batch_size: 128
+  val_split: 0.1
+
+training:
+  epochs: 30
+  lr: 0.0001
+  alpha_kd: 1.0
+  keep_ratio: 0.85
+  weight_decay: 0.05
+
+
+system:
+  device: cuda
